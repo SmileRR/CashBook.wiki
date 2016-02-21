@@ -13,6 +13,7 @@
 * 代码-》 GITHUB
 * 产品-》 记账， 用户注册
 * 架构
+
 ## 版本1： 
 * 实现 UI-》Spring Restful -》 MYSQL  -> LINUX,MAVEN, VMWARE, 压力测试软件, GIT 管理，性能监控软件，日志记录
 * 准备：文档共享管理库(github)，
